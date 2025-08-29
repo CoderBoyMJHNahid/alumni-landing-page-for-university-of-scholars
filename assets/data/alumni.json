@@ -1,0 +1,242 @@
+[
+  {
+    "ALUMNI_ID": 1,
+    "CURRENT_EMPLOYER": "CodersBoy Software",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1754851945137_art3.jpg",
+    "LINKEDIN_PROFILE": "https://www.linkedin.com/in/coderboymjhnahid/",
+    "F_NAME": "Md Nahid Islam",
+    "DEPARTMENT_MAJOR": "Computer Science and Engineering"
+  },
+  {
+    "ALUMNI_ID": 2,
+    "CURRENT_EMPLOYER": "Own business",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1755001813600_WhatsApp Image 2025-01-06 at 22.24.57_15b9e6d0.jpg",
+    "LINKEDIN_PROFILE": "https://www.facebook.com/me/",
+    "F_NAME": "Md Shahidul Islam",
+    "DEPARTMENT_MAJOR": "Textile Engineering"
+  },
+  {
+    "ALUMNI_ID": 3,
+    "CURRENT_EMPLOYER": "Bangladeah Police",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1755002034756_1000115202.jpg",
+    "LINKEDIN_PROFILE": null,
+    "F_NAME": "Ashfikur Rahman",
+    "DEPARTMENT_MAJOR": "English"
+  },
+  {
+    "ALUMNI_ID": 4,
+    "CURRENT_EMPLOYER": "Winstar Mobile",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1755065656141_Clipboard01.jpg",
+    "LINKEDIN_PROFILE": null,
+    "F_NAME": "Md",
+    "DEPARTMENT_MAJOR": "Electrical and Electronic Engineering"
+  },
+  {
+    "ALUMNI_ID": 5,
+    "CURRENT_EMPLOYER": "Nitol Niloy Grouup",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1755070318660_sakhawat nng pp.jpg",
+    "LINKEDIN_PROFILE": "www.linkedin.com/in/mohammad-sakhawat-hossain-ab411a68",
+    "F_NAME": "MOHAMMAD SAKHAWAT HOSSAIN",
+    "DEPARTMENT_MAJOR": "Business Administration"
+  },
+  {
+    "ALUMNI_ID": 6,
+    "CURRENT_EMPLOYER": null,
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1755108432259_IMG-20250614-WA0007.jpg",
+    "LINKEDIN_PROFILE": null,
+    "F_NAME": "S Imam Mehedi Hasan",
+    "DEPARTMENT_MAJOR": "Business Administration"
+  },
+  {
+    "ALUMNI_ID": 7,
+    "CURRENT_EMPLOYER": "Walton Hi Tech Industries PLC. (WALTON GROUP)",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/profile_1755122734724_20231213202511_IMG_7587.jpeg",
+    "LINKEDIN_PROFILE": "https://www.facebook.com/share/16TQwDwGdk/",
+    "F_NAME": "Md. Shahin Sarkar",
+    "DEPARTMENT_MAJOR": "Electrical and Electronic Engineering"
+  },
+  {
+    "ALUMNI_ID": 8,
+    "CURRENT_EMPLOYER": "ICOM Solutions Limited",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1755178276030_2x2.jpeg",
+    "LINKEDIN_PROFILE": null,
+    "F_NAME": "MOHAMMAD ULLAH",
+    "DEPARTMENT_MAJOR": "Business Administration"
+  },
+  {
+    "ALUMNI_ID": 9,
+    "CURRENT_EMPLOYER": "Epyllion Group",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/profile_1755577110343_IMG-20231220-WA0058(1).jpg",
+    "LINKEDIN_PROFILE": "https://www.facebook.com/share/14JdhXjurh7/?mibextid=wwXIfr",
+    "F_NAME": "Khaladur Rahaman Talukder",
+    "DEPARTMENT_MAJOR": "Business Administration"
+  },
+  {
+    "ALUMNI_ID": 10,
+    "CURRENT_EMPLOYER": "M/s N J Engineering Enterprise",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1755251178657_1000067437.jpg",
+    "LINKEDIN_PROFILE": null,
+    "F_NAME": "Niten Chakma",
+    "DEPARTMENT_MAJOR": "Electrical and Electronic Engineering"
+  },
+  {
+    "ALUMNI_ID": 11,
+    "CURRENT_EMPLOYER": "Mir Ceramic Ltd.",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1755324975160_IMG-20250815-WA0002.jpg",
+    "LINKEDIN_PROFILE": "https://www.linkedin.com/in/md-niaj-morshed-026250337",
+    "F_NAME": "Md. Niaj Morshed",
+    "DEPARTMENT_MAJOR": "Business Administration"
+  },
+  {
+    "ALUMNI_ID": 12,
+    "CURRENT_EMPLOYER": "Bangladesh Bank",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1755508844208_PP_Resized.jpg",
+    "LINKEDIN_PROFILE": "https://www.facebook.com/share/1Fo9PVXuLd/",
+    "F_NAME": "MD. ROKANUZZAMAN",
+    "DEPARTMENT_MAJOR": "Business Administration"
+  },
+  {
+    "ALUMNI_ID": 13,
+    "CURRENT_EMPLOYER": "Bangladesh Engineering",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1755628615560_Kibria.jpg",
+    "LINKEDIN_PROFILE": "https://www.facebook.com/kibria.chairman/",
+    "F_NAME": "Md. Golam Kibria",
+    "DEPARTMENT_MAJOR": "Electrical and Electronic Engineering"
+  },
+  {
+    "ALUMNI_ID": 14,
+    "CURRENT_EMPLOYER": "ACI Ltd",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1755829158999_1000101978.jpg",
+    "LINKEDIN_PROFILE": null,
+    "F_NAME": "Md. Syadul Islam Sumon",
+    "DEPARTMENT_MAJOR": "Business Administration"
+  },
+  {
+    "ALUMNI_ID": 15,
+    "CURRENT_EMPLOYER": "Eastern Cement Industries Ltd",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1755876182984_1000174614.jpg",
+    "LINKEDIN_PROFILE": "https://www.facebook.com/share/175RXiyrvx/",
+    "F_NAME": "Mahbubul Alam",
+    "DEPARTMENT_MAJOR": "Business Administration"
+  },
+  {
+    "ALUMNI_ID": 16,
+    "CURRENT_EMPLOYER": "Standard Chartered Bank",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1755887242276_IMG_1299.jpeg",
+    "LINKEDIN_PROFILE": "https://www.facebook.com/md.emdadul.haque.367500?mibextid=wwXIfr&mibextid=wwXIfr",
+    "F_NAME": "Md Emdadul Haque",
+    "DEPARTMENT_MAJOR": "Business Administration"
+  },
+  {
+    "ALUMNI_ID": 17,
+    "CURRENT_EMPLOYER": "Rehan Uddin",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1755929717202_487795089_4238384143154030_7571351484563571006_n.jpg",
+    "LINKEDIN_PROFILE": null,
+    "F_NAME": "Rashid Ul Islam",
+    "DEPARTMENT_MAJOR": "Electrical and Electronic Engineering"
+  },
+  {
+    "ALUMNI_ID": 18,
+    "CURRENT_EMPLOYER": null,
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1756192748710_IMG-20240708-WA0000-1.jpg",
+    "LINKEDIN_PROFILE": "https://www.facebook.com/share/169nR7cThc/",
+    "F_NAME": "Md Siam Ul Mulk",
+    "DEPARTMENT_MAJOR": "English"
+  },
+  {
+    "ALUMNI_ID": 19,
+    "CURRENT_EMPLOYER": "Metro Global Telecom Services Pvt. Ltd.",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1756230076928_Nafiz.jpg",
+    "LINKEDIN_PROFILE": "https://www.linkedin.com/in/nafizshahriar/",
+    "F_NAME": "Kh. Nafizul Haque",
+    "DEPARTMENT_MAJOR": "Computer Science and Engineering"
+  },
+  {
+    "ALUMNI_ID": 20,
+    "CURRENT_EMPLOYER": "Ahmed Zobaer & Co",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1756262061321_IMG_2701.jpeg",
+    "LINKEDIN_PROFILE": null,
+    "F_NAME": "Ahmed Ashik Zobaer",
+    "DEPARTMENT_MAJOR": "Business Administration"
+  },
+  {
+    "ALUMNI_ID": 21,
+    "CURRENT_EMPLOYER": "Bangladesh Red Creascent Society",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1756310412537_Nibir1.jpg",
+    "LINKEDIN_PROFILE": null,
+    "F_NAME": "MD. NAFIZ KALAM NIBIR",
+    "DEPARTMENT_MAJOR": "Computer Science and Engineering"
+  },
+  {
+    "ALUMNI_ID": 22,
+    "CURRENT_EMPLOYER": "UAPP",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1756312379230_2025-02-22 at 16.05.35_d23e8429uux(1).png",
+    "LINKEDIN_PROFILE": "https://www.linkedin.com/in/riadhossain0x/",
+    "F_NAME": "Md Riad Hossain",
+    "DEPARTMENT_MAJOR": "Computer Science and Engineering"
+  },
+  {
+    "ALUMNI_ID": 23,
+    "CURRENT_EMPLOYER": "Super Gas LTD.",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/profile_1756363164561_My PIC.jpg",
+    "LINKEDIN_PROFILE": null,
+    "F_NAME": "Md. Monjurul Hassan SOHAG",
+    "DEPARTMENT_MAJOR": "Electrical and Electronic Engineering"
+  },
+  {
+    "ALUMNI_ID": 24,
+    "CURRENT_EMPLOYER": "Ezzy Group",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1756373525541_USA Visa Photo-.jpg",
+    "LINKEDIN_PROFILE": "https://www.linkedin.com/in/aun-ali-94a3a2239?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    "F_NAME": "Md Aun Ali",
+    "DEPARTMENT_MAJOR": "Business Administration"
+  },
+  {
+    "ALUMNI_ID": 25,
+    "CURRENT_EMPLOYER": "University of Scholars",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1756379371589_WhatsApp Image 2025-08-28 at 5.07.52 PM.jpeg",
+    "LINKEDIN_PROFILE": "Zahorul Hoque",
+    "F_NAME": "Zahorul Hoque",
+    "DEPARTMENT_MAJOR": "Business Administration"
+  },
+  {
+    "ALUMNI_ID": 26,
+    "CURRENT_EMPLOYER": "University of Scholars",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1756380360611_WhatsApp Image 2025-08-02 at 2.03.01 PM.jpeg",
+    "LINKEDIN_PROFILE": "https://www.facebook.com/share/1FB5aCi5BA/",
+    "F_NAME": "Abul Kalam Azad",
+    "DEPARTMENT_MAJOR": "Business Administration"
+  },
+  {
+    "ALUMNI_ID": 27,
+    "CURRENT_EMPLOYER": "T.K. Group.",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1756401764655_Alam Chowdhury_Photo.jpeg",
+    "LINKEDIN_PROFILE": "https://www.facebook.com/share/14LYvDRjFUJ/",
+    "F_NAME": "Md. Alam Chowdhury",
+    "DEPARTMENT_MAJOR": "Business Administration"
+  },
+  {
+    "ALUMNI_ID": 28,
+    "CURRENT_EMPLOYER": "Tulip Housing ltd.",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1756457273052_1535884370792.jpg",
+    "LINKEDIN_PROFILE": null,
+    "F_NAME": "MD. MOMINUL ISLAM",
+    "DEPARTMENT_MAJOR": "Business Administration"
+  },
+  {
+    "ALUMNI_ID": 29,
+    "CURRENT_EMPLOYER": "Changwon Bangladesh Ltd.",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1756457299527_rsz_1rsz_whatsapp_image_2024-03-04_at_103527_bf1ced78-removebg-preview_1.jpg",
+    "LINKEDIN_PROFILE": null,
+    "F_NAME": "Md. Abu Raihan",
+    "DEPARTMENT_MAJOR": "Electrical and Electronic Engineering"
+  },
+  {
+    "ALUMNI_ID": 30,
+    "CURRENT_EMPLOYER": "Epic Group Bangladesh",
+    "PROFILE_PHOTO": "assets/images/uploads/profile_photos/1756462886583_1000045302.jpg",
+    "LINKEDIN_PROFILE": null,
+    "F_NAME": "MD MAFIZUR RAHMAN",
+    "DEPARTMENT_MAJOR": "Business Administration"
+  }
+]

@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>University Of Scholars Alumni Association</title>
+
+    <link
+      rel="shortcut icon"
+      href="assets/images/favicon.png"
+      type="image/x-icon"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="assets/css/style.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <body>
+    <!-- header -->
+    <header>
+      <nav class="navbar navbar-expand-lg">
+        <div class="container">
+          <a
+            class="navbar-brand logo_img"
+            href="index.html"
+          >
+            <img
+              src="assets/images/logo.png"
+              alt="Logo Image"
+            />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-end"
+            id="navbarSupportedContent"
+          >
+            <ul class="navbar-nav mb-2 gap-4 mb-lg-0">
+              <li class="nav-item">
+                <a
+                  class="nav-link active"
+                  aria-current="page"
+                  href="#"
+                  >Home</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  aria-current="page"
+                  href="#about"
+                  >About</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  aria-current="page"
+                  href="#members"
+                  >Alumni Members</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  aria-current="page"
+                  href="#contact"
+                  >Contact</a
+                >
+              </li>
+              <li class="nav-item">
+                <a
+                  class="nav-link"
+                  aria-current="page"
+                  href="admin/index.jsp"
+                  >Login</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <section
+      id="hero_section"
+      class="position-relative"
+      style="height: 90vh; overflow: hidden"
+    >
+      <!-- Video background -->
+      <video
+        muted
+        autoplay
+        loop
+        playsinline
+        class="position-absolute top-0 start-0 w-100 h-100"
+        style="object-fit: cover; z-index: 0"
+      >
+        <source
+          src="assets/images/intro.mp4"
+          type="video/mp4"
+        />
+      </video>
+
+      <!-- Overlay with text and button -->
+      <div
+        class="position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center"
+        style="background-color: rgba(0, 0, 0, 0.2); z-index: 1"
+      >
+        <div class="text-center text-white px-3 mt-5">
+          <h1 class="display-4 fw-bold mt-5">
+            Welcome to the University Alumni Network
+          </h1>
+
+          <p class="lead w-75 m-auto mt-3">
+            Reconnect with your peers and relive the moments that defined your
+            university journey. Stay connected with the campus and fellow
+            graduates through our alumni network. Inspire the next generation,
+            share your success, and grow within a global community of leaders
+            and innovators.
+          </p>
+          <a
+            href="register.html"
+            class="btn btn_join mt-5"
+            >Join Now</a
+          >
+        </div>
+      </div>
+    </section>
+    <section>
+      <div class="container my-4">
+        <div class="row justify-content-center">
+          <div class="col-12 text-center mb-5">
+            <div class="heading_wrapper">
+              <h2>Meet Our <span>Alumni</span> by Department</h2>
+              <p>
+                Discover alumni journeys across diverse fields — from technology
+                and business to arts and humanities.
+              </p>
+            </div>
+          </div>
+
+          <!-- Department Card 1 -->
+          <div class="col-md-6 col-lg-4 d-flex justify-content-center mb-5">
+            <div class="dept_wra">
+              <div class="img_wrapper position-relative">
+                <img
+                  src="assets/images/cse_cat.jpg"
+                  alt="CSE Department"
+                />
+                <div class="overlay_cat_img">
+                  <a href="#">View Alumni</a>
+                </div>
+              </div>
+              <h2>Computer Science and Engineering</h2>
+            </div>
+          </div>
+
+          <!-- Department Card 2 -->
+          <div class="col-md-6 col-lg-4 d-flex justify-content-center mb-5">
+            <div class="dept_wra">
+              <div class="img_wrapper position-relative">
+                <img
+                  src="assets/images/eee_cat.jpg"
+                  alt="English Department"
+                />
+                <div class="overlay_cat_img">
+                  <a href="#">View Alumni</a>
+                </div>
+              </div>
+              <h2>Electrical and Electronic Engineering</h2>
+            </div>
+          </div>
+
+          <!-- Department Card 3 -->
+          <div class="col-md-6 col-lg-4 d-flex justify-content-center mb-5">
+            <div class="dept_wra">
+              <div class="img_wrapper position-relative">
+                <img
+                  src="assets/images/texttile_cat.jpg"
+                  alt="Textile Engineering"
+                />
+                <div class="overlay_cat_img">
+                  <a href="#">View Alumni</a>
+                </div>
+              </div>
+              <h2>Textile Engineering</h2>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 d-flex justify-content-center mb-5">
+            <div class="dept_wra">
+              <div class="img_wrapper position-relative">
+                <img
+                  src="assets/images/eng_cat.jpg"
+                  alt="English"
+                />
+                <div class="overlay_cat_img">
+                  <a href="#">View Alumni</a>
+                </div>
+              </div>
+              <h2>English</h2>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4 d-flex justify-content-center mb-5">
+            <div class="dept_wra">
+              <div class="img_wrapper position-relative">
+                <img
+                  src="assets/images/bba_cat.jpg"
+                  alt="Business Administration"
+                />
+                <div class="overlay_cat_img">
+                  <a href="#">View Alumni</a>
+                </div>
+              </div>
+              <h2>Business Administration</h2>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="about">
+      <div class="container my-5">
+        <div class="row align-items-center">
+          <div class="col-lg-6">
+            <img
+              src="assets/images/about.jpg"
+              alt="About image"
+            />
+          </div>
+          <div class="col-lg-6">
+            <div class="ms-lg-4 ms-0 mt-4 mt-lg-0">
+              <h2>About Our Alumni Association</h2>
+              <p>
+                The University of Scholars Alumni Association serves as a bridge
+                between the past and the future — reconnecting graduates,
+                celebrating achievements, and strengthening our university
+                community. We’re committed to fostering lifelong connections and
+                empowering every member with valuable resources and
+                opportunities.
+              </p>
+              <div class="row">
+                <div class="col-12">
+                  <h4 class="mb-4">Why Join the Alumni Community?</h4>
+                </div>
+                <div class="col-md-6">
+                  <p class="feature_list">Scholarship Opportunities</p>
+                </div>
+                <div class="col-md-6">
+                  <p class="feature_list">Help Current Students</p>
+                </div>
+                <div class="col-md-6">
+                  <p class="feature_list">Build Our Community</p>
+                </div>
+                <div class="col-md-6">
+                  <p class="feature_list">Find Career Resources</p>
+                </div>
+              </div>
+              <div class="row mt-5">
+                <div class="col-lg-4">
+                  <div class="count_number_wrapper text-center">
+                    <h1 id="totalAlumni">0</h1>
+                    <h5>
+                      <i class="fa-solid fa-graduation-cap"></i> Total Alumni
+                    </h5>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="count_number_wrapper text-center">
+                    <h1>99%</h1>
+                    <h5><i class="fa-solid fa-thumbs-up"></i> Success Rate</h5>
+                  </div>
+                </div>
+                <div class="col-lg-4">
+                  <div class="count_number_wrapper text-center">
+                    <h1 id="industryCount">0</h1>
+                    <h5>
+                      <i class="fa-solid fa-industry"></i> Alumni Industry
+                    </h5>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- <section>
+      <div class="container my-5">
+        <div class="row">
+          <div class="col-12 text-center mb-5">
+            <div class="heading_wrapper">
+              <h2>Executive <span>Roles</span> of Our Alumni</h2>
+              <p>
+                Learn about the alumni serving in official positions that drive
+                the mission and spirit of our network.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <section id="counter_section">
+      <div class="container">
+        <div class="row">
+          <!-- Countdown Timer -->
+          <div class="col-12 text-center">
+            <h2 class="fs-1">Upcoming Alumni Election</h2>
+            <h4 class="text-white">Countdown to Election Day:</h4>
+            <div
+              id="countdown"
+              class="d-flex justify-content-center fs-4 gap-4 mt-3"
+            >
+              <div><span id="days">15</span> Days</div>
+              <div><span id="hours">00</span> Hours</div>
+              <div><span id="minutes">00</span> Minutes</div>
+              <div><span id="seconds">00</span> Seconds</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="members" class="recent-alumni-section py-5 bg-light">
+      <div class="container my-4">
+        <div class="row justify-content-center mb-5">
+          <div class="col-12 text-center">
+            <div class="heading_wrapper">
+              <h2>Recently <span>Joined</span> Alumni Members</h2>
+              <p>
+                Meet the newest members of our alumni community — reconnect and
+                grow your network.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div
+          class="row"
+          id="recents-alumni-members"
+        >
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-5">
+      <div class="container my-4">
+        <div class="row justify-content-center mb-5">
+          <div class="col-12 text-center">
+            <div class="heading_wrapper">
+              <h2>Need <span>Help?</span> We're Here to Answer</h2>
+              <p>
+                Get answers to common questions or reach out directly — your
+                connection with the alumni community matters.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row align-items-center">
+          <div class="col-lg-7">
+            <div
+              class="accordion"
+              id="faqAccordion"
+            >
+              <div class="accordion-item">
+                <h2
+                  class="accordion-header"
+                  id="headingOne"
+                >
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq1"
+                    aria-expanded="true"
+                    aria-controls="faq1"
+                  >
+                    1. What is the purpose of the Alumni Association portal?
+                  </button>
+                </h2>
+                <div
+                  id="faq1"
+                  class="accordion-collapse collapse show"
+                  aria-labelledby="headingOne"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    The Alumni Association portal reconnects graduates, fosters
+                    lasting ties with the university, and offers tools for
+                    networking, development, and giving back.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2
+                  class="accordion-header"
+                  id="headingTwo"
+                >
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq2"
+                    aria-expanded="false"
+                    aria-controls="faq2"
+                  >
+                    2. How can I find fellow alumni through the portal?
+                  </button>
+                </h2>
+                <div
+                  id="faq2"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="headingTwo"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Use the Alumni Directory to search by industry, region,
+                    program, or graduation year. Easily connect with mentors,
+                    classmates, and collaborators.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2
+                  class="accordion-header"
+                  id="headingThree"
+                >
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq3"
+                    aria-expanded="false"
+                    aria-controls="faq3"
+                  >
+                    3. Are there any alumni events or reunions I can attend?
+                  </button>
+                </h2>
+                <div
+                  id="faq3"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="headingThree"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Yes! Check out the Events and Reunions section to view
+                    upcoming reunions, webinars, and networking sessions. You
+                    can also RSVP directly online.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2
+                  class="accordion-header"
+                  id="headingFour"
+                >
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq4"
+                    aria-expanded="false"
+                    aria-controls="faq4"
+                  >
+                    4. Does the portal offer career support for alumni?
+                  </button>
+                </h2>
+                <div
+                  id="faq4"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="headingFour"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Yes. The Career Services section includes mentorship
+                    programs, job boards, and resources to support alumni in
+                    their career journey.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2
+                  class="accordion-header"
+                  id="headingFive"
+                >
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq5"
+                    aria-expanded="false"
+                    aria-controls="faq5"
+                  >
+                    5. How can I contribute to the university as an alumnus?
+                  </button>
+                </h2>
+                <div
+                  id="faq5"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="headingFive"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Visit the Donations & Giving section to support
+                    scholarships, infrastructure, and more. Your contributions
+                    make a direct impact on future students.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2
+                  class="accordion-header"
+                  id="headingSix"
+                >
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq6"
+                    aria-expanded="false"
+                    aria-controls="faq6"
+                  >
+                    6. Are alumni accomplishments recognized?
+                  </button>
+                </h2>
+                <div
+                  id="faq6"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="headingSix"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Yes. The Alumni Spotlights section celebrates alumni
+                    achievements, recognizing professional, charitable, and
+                    social contributions.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2
+                  class="accordion-header"
+                  id="headingSeven"
+                >
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq7"
+                    aria-expanded="false"
+                    aria-controls="faq7"
+                  >
+                    7. What benefits come with joining the Alumni Association?
+                  </button>
+                </h2>
+                <div
+                  id="faq7"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="headingSeven"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Members enjoy special discounts, access to university
+                    facilities, and exclusive services that support continued
+                    connection and growth.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h2
+                  class="accordion-header"
+                  id="headingEight"
+                >
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#faq8"
+                    aria-expanded="false"
+                    aria-controls="faq8"
+                  >
+                    8. Can I give feedback or suggestions about the alumni
+                    portal?
+                  </button>
+                </h2>
+                <div
+                  id="faq8"
+                  class="accordion-collapse collapse"
+                  aria-labelledby="headingEight"
+                  data-bs-parent="#faqAccordion"
+                >
+                  <div class="accordion-body">
+                    Yes! Use the Alumni Feedback section to submit ideas or
+                    suggestions to improve the portal and alumni engagement
+                    programs.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="ms-lg-4 ms-0 mt-4 mt-lg-0">
+              <h2 class="mb-3">Contact Us</h2>
+              <form>
+                <div class="mb-3">
+                  <label
+                    for="fullName"
+                    class="form-label"
+                    >Full Name</label
+                  >
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="fullName"
+                    placeholder="Your full name"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label
+                    for="emailAddress"
+                    class="form-label"
+                    >Email address</label
+                  >
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="emailAddress"
+                    placeholder="you@example.com"
+                    required
+                  />
+                </div>
+                <div class="mb-3">
+                  <label
+                    for="phoneNumber"
+                    class="form-label"
+                    >Phone</label
+                  >
+                  <input
+                    type="tel"
+                    class="form-control"
+                    id="phoneNumber"
+                    placeholder="Your phone number"
+                  />
+                </div>
+                <div class="mb-3">
+                  <label
+                    for="userMessage"
+                    class="form-label"
+                    >Message</label
+                  >
+                  <textarea
+                    class="form-control"
+                    id="userMessage"
+                    rows="4"
+                    placeholder="Write your message here..."
+                    required
+                  ></textarea>
+                </div>
+                <button
+                  type="submit"
+                  class="btn contact w-100"
+                  style="background: #5e1335;color: white;"
+                >
+                  Send Message
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="row">
+          <p class="mb-0">
+            Copyright © 2025 University of Scholars. All Rights Reserved
+          </p>
+        </div>
+      </div>
+    </footer>
+    <script src="assets/js/home.js"></script>
+  </body>
+</html>
